@@ -1,0 +1,6 @@
+string target_cup
+string target_plate
+string active_arm
+---
+bool accepted
+string message

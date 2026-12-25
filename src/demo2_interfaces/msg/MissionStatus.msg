@@ -1,0 +1,9 @@
+std_msgs/Header header
+string state
+string message
+string error_code
+string target_cup
+string target_plate
+string active_arm
+bool holding_object
+float64 elapsed_sec
