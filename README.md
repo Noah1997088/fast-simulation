@@ -379,3 +379,11 @@ ros2 run demo2_baseline mission_cli --reset-only
 - Demo 1 使用 COCO 预训练的 YOLOv8n 检测行人类，配合固定参数 P 控制器追踪目标；目标被遮挡或离开视野时会停车等待。
 - Demo 2 当前版本使用 Gazebo 真值、解析 IK 和确定性状态机完成取放，不包含训练模型权重；如需替换为视觉感知或学习策略，可在现有接口基础上扩展。
 - 本仓库不分发第三方模型权重；Ultralytics、ROS、Gazebo 等组件请遵循各自许可证。
+
+---
+
+## License
+
+本项目采用 [MIT License](LICENSE) 开源。
+
+仓库不分发第三方模型权重；ROS 2、Gazebo、Ultralytics 等依赖组件遵循其各自许可证。
